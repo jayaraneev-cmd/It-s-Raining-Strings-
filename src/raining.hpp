@@ -1,5 +1,6 @@
-#pragma once
+#ifndef RAINING_HPP
+#define RAINING_HPP
 
-#include <string>
+void runProgram();
 
-std::string hello();
+#endif
